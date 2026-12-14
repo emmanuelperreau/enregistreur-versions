@@ -33,6 +33,14 @@ Rouvrir l'app, cliquer sur les guillemets et accepter les deux demandes. Les mis
 - Une fois par jour, l'app lit dans ce dépôt quelle est la dernière version, et la propose dans son menu. Rien n'est envoyé, et rien n'est installé sans un clic.
 - Le son ne quitte jamais le Mac. Le texte d'une transcription n'est envoyé à Anthropic que si vous activez vous-même la synthèse par Claude, avec votre propre clé.
 
+## Confidentialité
+
+L'Enregistreur n'a ni serveur ni compte : personne d'autre que vous ne reçoit vos enregistrements, vos transcriptions ou vos données.
+
+- Les enregistrements, les transcriptions et les réglages restent sur votre Mac, dans le dossier que vous choisissez.
+- Agenda Google (si vous connectez votre compte) : l'app demande seulement la lecture de vos agendas (`calendar.readonly`), pour nommer une séance d'après le rendez-vous en cours. Les événements sont lus directement chez Google depuis votre Mac ; rien n'est copié ailleurs ni transmis à un tiers. L'autorisation est gardée dans le trousseau du Mac et se retire à tout moment depuis l'app ou depuis [myaccount.google.com/permissions](https://myaccount.google.com/permissions). L'usage des données reçues des API Google respecte le [règlement sur les données utilisateur des services d'API Google](https://developers.google.com/terms/api-services-user-data-policy), y compris ses exigences d'usage limité.
+- Les seules autres sorties réseau sont celles décrites ci-dessus, dans « Ce que l'app télécharge et envoie ».
+
 ## Enregistrer d'autres personnes
 
 Selon le pays et le contexte, enregistrer quelqu'un sans le prévenir peut être interdit. Prévenir les personnes enregistrées relève de la seule responsabilité de l'utilisateur.
