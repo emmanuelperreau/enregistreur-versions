@@ -30,16 +30,18 @@ Rouvrir l'app, cliquer sur les guillemets et accepter les deux demandes. Les mis
 ## Ce que l'app télécharge et envoie
 
 - À son premier lancement, l'app télécharge chez NVIDIA l'outil qui distingue les voix d'une vidéo et son modèle (115 Mo, une fois). Rien n'est envoyé.
+- À la première transcription d'une langue, macOS télécharge chez Apple le modèle de dictée de cette langue. Rien n'est envoyé.
 - Une fois par jour, l'app lit dans ce dépôt quelle est la dernière version, et la propose dans son menu. Rien n'est envoyé, et rien n'est installé sans un clic.
-- Le son ne quitte jamais le Mac. Le texte d'une transcription n'est envoyé à Anthropic que si vous activez vous-même la synthèse par Claude, avec votre propre clé.
+- L'app n'envoie jamais le son. Si vous rangez les enregistrements dans un dossier synchronisé (iCloud Drive, Google Drive, Dropbox…), c'est ce service qui les copie en ligne, son compris.
+- Le texte d'une transcription ne part chez Anthropic que par trois options que vous activez vous-même : la synthèse par Claude, avec votre propre clé ; l'extension « Enregistreur » de l'app Claude, pour ce que Claude lit quand vous le lui demandez (liste des enregistrements, transcriptions) ; les questions posées à @Claude pendant un enregistrement, où partent, par Claude Code s'il est sur votre Mac, la question, le texte entendu jusque-là et ce que Claude lit pour répondre : fichiers du Mac et, par les connecteurs de votre compte Claude, mails, agenda, documents, WhatsApp.
+- Si vous connectez un agenda Google dans le menu, l'app y lit les rendez-vous autour de l'heure de chaque enregistrement : seuls partent votre autorisation d'accès, en lecture seule, et cet horaire.
 
 ## Confidentialité
 
-L'Enregistreur n'a ni serveur ni compte : personne d'autre que vous ne reçoit vos enregistrements, vos transcriptions ou vos données.
+L'Enregistreur n'a ni serveur ni compte : ses auteurs ne reçoivent ni vos enregistrements, ni vos transcriptions, ni vos données.
 
-- Les enregistrements, les transcriptions et les réglages restent sur votre Mac, dans le dossier que vous choisissez.
-- Agenda Google (si vous connectez votre compte) : l'app demande seulement la lecture de vos agendas (`calendar.readonly`), pour nommer une séance d'après le rendez-vous en cours. Les événements sont lus directement chez Google depuis votre Mac ; rien n'est copié ailleurs ni transmis à un tiers. L'autorisation est gardée dans le trousseau du Mac et se retire à tout moment depuis l'app ou depuis [myaccount.google.com/permissions](https://myaccount.google.com/permissions). L'usage des données reçues des API Google respecte le [règlement sur les données utilisateur des services d'API Google](https://developers.google.com/terms/api-services-user-data-policy), y compris ses exigences d'usage limité.
-- Les seules autres sorties réseau sont celles décrites ci-dessus, dans « Ce que l'app télécharge et envoie ».
+- Les enregistrements et les transcriptions sont rangés dans le dossier que vous choisissez, et les réglages restent sur votre Mac. Ce qui peut en sortir est décrit ci-dessus, dans « Ce que l'app télécharge et envoie » ; l'app n'a pas d'autre sortie réseau.
+- Agenda Google (si vous connectez votre compte) : l'app demande seulement la lecture de vos agendas (`calendar.readonly`) et l'adresse du compte, qu'elle affiche dans son menu. Les rendez-vous sont lus directement chez Google depuis votre Mac. Leur titre et leurs participants servent, sur le Mac, à nommer la séance et, dans un appel à deux, l'autre voix de la transcription. L'app ne transmet le rendez-vous lui-même à personne ; le nom ou le sujet qui en est tiré peut partir chez Anthropic si vous activez la synthèse, l'extension de l'app Claude ou @Claude. L'autorisation est gardée dans le trousseau du Mac : « Retirer ce compte », dans le menu, l'efface du Mac, et [myaccount.google.com/permissions](https://myaccount.google.com/permissions) la supprime chez Google. L'usage des données reçues des API Google respecte le [règlement sur les données utilisateur des services d'API Google](https://developers.google.com/terms/api-services-user-data-policy), y compris ses exigences d'usage limité.
 
 ## Enregistrer d'autres personnes
 
