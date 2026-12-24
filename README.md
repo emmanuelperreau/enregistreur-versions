@@ -33,7 +33,10 @@ Rouvrir l'app, cliquer sur les guillemets et accepter les deux demandes. Les mis
 - À la première transcription d'une langue, macOS télécharge chez Apple le modèle de dictée de cette langue. Rien n'est envoyé.
 - Une fois par jour, l'app lit dans ce dépôt quelle est la dernière version, et la propose dans son menu. Rien n'est envoyé, et rien n'est installé sans un clic.
 - L'app n'envoie jamais le son. Si vous rangez les enregistrements dans un dossier synchronisé (iCloud Drive, Google Drive, Dropbox…), c'est ce service qui les copie en ligne, son compris.
-- Le texte d'une transcription ne part chez Anthropic que par trois options que vous activez vous-même : la synthèse par Claude, avec votre propre clé ; l'extension « Enregistreur » de l'app Claude, pour ce que Claude lit quand vous le lui demandez (liste des enregistrements, transcriptions) ; les questions posées à @Claude pendant un enregistrement, où partent, par Claude Code s'il est sur votre Mac, la question, le texte entendu jusque-là et ce que Claude lit pour répondre : fichiers du Mac et, par les connecteurs de votre compte Claude, mails, agenda, documents, WhatsApp.
+- Le texte d'une transcription ne part chez Anthropic que par trois options, que vous activez vous-même :
+  - la synthèse par Claude, avec votre propre clé : la transcription entière ;
+  - l'extension « Enregistreur » de l'app Claude : ce que Claude lit quand vous le lui demandez (liste des enregistrements, transcriptions) ;
+  - les questions posées à @Claude pendant un enregistrement : la question, le texte entendu jusque-là et ce que Claude lit pour répondre. @Claude passe par Claude Code, s'il est sur votre Mac, et peut lire les fichiers du Mac, votre mémoire, les mails, l'agenda, les documents et WhatsApp par les connecteurs de votre compte Claude, et ce que vos réglages de Claude Code autorisent déjà.
 - Si vous connectez un agenda Google dans le menu, l'app y lit les rendez-vous autour de l'heure de chaque enregistrement : seuls partent votre autorisation d'accès, en lecture seule, et cet horaire.
 
 ## Confidentialité
@@ -41,7 +44,13 @@ Rouvrir l'app, cliquer sur les guillemets et accepter les deux demandes. Les mis
 L'Enregistreur n'a ni serveur ni compte : ses auteurs ne reçoivent ni vos enregistrements, ni vos transcriptions, ni vos données.
 
 - Les enregistrements et les transcriptions sont rangés dans le dossier que vous choisissez, et les réglages restent sur votre Mac. Ce qui peut en sortir est décrit ci-dessus, dans « Ce que l'app télécharge et envoie » ; l'app n'a pas d'autre sortie réseau.
-- Agenda Google (si vous connectez votre compte) : l'app demande seulement la lecture de vos agendas (`calendar.readonly`) et l'adresse du compte, qu'elle affiche dans son menu. Les rendez-vous sont lus directement chez Google depuis votre Mac. Leur titre et leurs participants servent, sur le Mac, à nommer la séance et, dans un appel à deux, l'autre voix de la transcription. L'app ne transmet le rendez-vous lui-même à personne ; le nom ou le sujet qui en est tiré peut partir chez Anthropic si vous activez la synthèse, l'extension de l'app Claude ou @Claude. L'autorisation est gardée dans le trousseau du Mac : « Retirer ce compte », dans le menu, l'efface du Mac, et [myaccount.google.com/permissions](https://myaccount.google.com/permissions) la supprime chez Google. L'usage des données reçues des API Google respecte le [règlement sur les données utilisateur des services d'API Google](https://developers.google.com/terms/api-services-user-data-policy), y compris ses exigences d'usage limité.
+- Agenda du Mac, Contacts et historique d'appels, si vous laissez l'app les lire : lus sur le Mac seulement, pour nommer la séance et, dans un appel à deux, l'autre voix. Le nom retenu est écrit dans le nom du dossier et dans la transcription, le sujet tiré d'un rendez-vous dans le nom du dossier : ils peuvent partir si vous activez une des trois options ci-dessus.
+- Agenda Google, si vous connectez votre compte :
+  - l'app demande seulement la lecture de vos agendas (`calendar.readonly`) et l'adresse du compte, qu'elle affiche dans son menu ;
+  - les rendez-vous sont lus directement chez Google depuis votre Mac. Leur titre et leurs participants servent, sur le Mac, à nommer la séance et, dans un appel à deux, l'autre voix de la transcription ;
+  - l'app ne transmet le rendez-vous lui-même à personne ; le nom ou le sujet qui en est tiré peut partir chez Anthropic si vous activez la synthèse, l'extension de l'app Claude ou @Claude ;
+  - l'autorisation est gardée dans le trousseau du Mac : « Retirer ce compte », dans le menu, l'efface du Mac, et [myaccount.google.com/permissions](https://myaccount.google.com/permissions) la supprime chez Google ;
+  - l'usage des données reçues des API Google respecte le [règlement sur les données utilisateur des services d'API Google](https://developers.google.com/terms/api-services-user-data-policy), y compris ses exigences d'usage limité.
 
 ## Enregistrer d'autres personnes
 
