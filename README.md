@@ -35,7 +35,7 @@ Rouvrir l'app, cliquer sur les guillemets et accepter les deux demandes. Les mis
 - L'app n'envoie jamais le son. Si vous rangez les enregistrements dans un dossier synchronisé (iCloud Drive, Google Drive, Dropbox…), c'est ce service qui les copie en ligne, son compris.
 - Le texte d'une transcription ne part chez Anthropic que par trois options, que vous activez vous-même :
   - la synthèse par Claude, avec votre propre clé : la transcription entière ;
-  - l'extension « Enregistreur » de l'app Claude : ce que Claude lit quand vous le lui demandez (liste des enregistrements, transcriptions) ;
+  - l'extension « Enregistreur » de l'app Claude : ce que Claude lit quand vous le lui demandez (liste des enregistrements, transcriptions avec vos échanges avec @Claude) ;
   - les questions posées à @Claude pendant un enregistrement : la question, le texte entendu jusque-là et ce que Claude lit pour répondre. @Claude passe par Claude Code, s'il est sur votre Mac, et peut lire les fichiers du Mac, votre mémoire, les mails, l'agenda, les documents et WhatsApp par les connecteurs de votre compte Claude, et ce que vos réglages de Claude Code autorisent déjà.
 - Si vous connectez un agenda Google dans le menu, l'app y lit les rendez-vous autour de l'heure de chaque enregistrement : seuls partent votre autorisation d'accès, en lecture seule, et cet horaire.
 
